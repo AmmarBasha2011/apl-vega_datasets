@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة vega_datasets للغة APL
 
 مكتبة vega_datasets للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vega_datasets`.
